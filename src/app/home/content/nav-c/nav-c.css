@@ -1,0 +1,20 @@
+.t1, .t2 {
+    text-align: center;
+    color: white;
+}
+.t1 {
+    width: 100%;
+    font-size: 40px;
+    font-family: 'inB';
+}
+.t2 {
+    margin-top: 15px;
+    font-family: 'inR';
+    color: #e1dfdf;
+    font-size: 14px;
+}
+@media only screen and (max-width: 520px ) {
+    .t1 {
+        font-size: 30px;
+    }
+}

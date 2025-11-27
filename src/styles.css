@@ -1,1 +1,29 @@
 /* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family: 'inB';
+    src: url('/assets/fonts/static/Inconsolata-Bold.ttf');
+}
+@font-face {
+    font-family: 'inM';
+    src: url('/assets/fonts/static/Inconsolata-Medium.ttf');
+}
+@font-face {
+    font-family: 'inR';
+    src: url('/assets/fonts/static/Inconsolata-Regular.ttf');
+}
+
+body, p, label{
+    margin: 0;
+    padding: 0; 
+
+}
+body{
+    max-height: 20vh;
+    overflow: hidden;
+}
+@media only screen and (max-width: 520px) {
+    body {
+        max-height: 5vh;
+        overflow: hidden;
+    }
+}

@@ -1,0 +1,12 @@
+<div class="title">
+    @if (msg == ''){
+        <p class="t1">Your Journey to Coding Conf</p>
+        <p class="t1">2025 Starts Here!</p>
+        <p class="t2">Secure your spot at next year's biggest coding conference.</p>
+
+    }@else{
+        <p class="t1" >Congrats, <span style="color: #fc796d">{{ msgArr[0] + msgArr[1]}}</span></p>
+        <p class="t1">Your Ticket is Ready</p>
+        <p class="t2">We've emailed your ticket to <span style="color: #fc796d;">{{ msgArr[2]  }} </span>and will send updates in the up to event.</p>
+    }
+</div>

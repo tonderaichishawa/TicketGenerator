@@ -1,0 +1,52 @@
+<div class="data">
+    @if (!preview || noDisplay) {
+        <div class="file">
+            <label for="avatar" class="upload">
+                Upload Avatar
+                <div class="upload-btn">
+                    <div class="icon">
+                        <img src="/assets/images/icon-upload.svg">
+                    </div>
+                    <p>Drag and drop or click to upload</p>
+                </div>
+                <span>
+                    <img src="/assets/images/icon-info.svg">
+                    <p>Upload your phot (JPG OR PNG. max size: 500kb).</p>
+                </span>
+            </label>
+            <input id="avatar" type="file" (change)="onFileSelected($event)" /><br>
+            <label class="text" for="name" >Full Name</label><br><br>
+            <input type="text" id="name" [(ngModel)]="name" name="name" placeholder="Tonderai Chishawa"><br><br>
+            <label class="text" for="email" >Email Address</label><br><br>
+            <input type="text" id="email" [(ngModel)]="email" name="email" placeholder="@example.com"><br><br>
+            <label class="text" for="git" >GitHub Username</label><br><br>
+            <input type="text" id="git" [(ngModel)]="git" name="git" placeholder="@yourusername"><br><br>
+            @if (disError){
+                <div class="error">
+                    <p style="color: #ff7373;">Please Enter Full Details!</p><br>
+                </div>
+            }
+            <div class="bt">
+                <button class="generate" (click)="Process()"> Generate My Ticket</button>
+            </div>
+        </div>
+    } @else {
+    <div class="ticket">
+        <div class="ticket-left">
+            <img src="/assets/images/logo-full.svg">
+            <p class="event-date" style="font-family: 'inM';">{{ date[0] + " " + date[1] }} , {{ date[2] }} / UnitedKingdom, Oxford</p>
+            <div class="profile">
+                <img [src]="preview" alt="profile picture">
+                <div class="tonde">
+                    <h3 style="font-family: 'inB';">{{ name }}</h3>
+                    <p style="font-family: 'inR';">{{ git }}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ticket-right">
+            <span style="font-family: 'inB';">#010609</span>
+        </div>
+    </div>
+    }
+</div>

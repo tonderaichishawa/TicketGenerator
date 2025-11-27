@@ -1,0 +1,39 @@
+.home{
+  display: block;       /* ensure the host element can have height */
+  height: 100vh;
+  width: 100%;        /* full viewport height */
+  background-image: url('/assets/images/background-desktop.png');
+  background-size: cover;     /* cover entire area */
+  background-position: center; /* center the image */
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+.sq-bb {
+    position: absolute;
+    bottom: 1%;
+    width: 500px;
+}
+.sq-t {
+    position: absolute;
+    right: 0;
+    top:10%;
+    width: 250px;
+}
+.sq-l{
+    position: absolute;
+    width: 100%;
+}
+.circle1 {
+    position: absolute;
+    left: 10%;
+    top: -10%;
+    width: 200px;
+    margin:0;
+}
+.circle2 {
+    position: absolute;
+    right: 25%;
+    top: 50%;
+    width: 200px;
+}
